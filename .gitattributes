@@ -1,0 +1,23 @@
+# 统一文本换行与二进制识别，避免 Windows / Linux 协作时出现整文件 diff
+* text=auto eol=lf
+
+# Windows 批处理必须使用 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 源码与文档统一 LF
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# 二进制文件：不做换行转换，也不做文本 diff
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.exe binary
+*.dll binary
