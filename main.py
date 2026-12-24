@@ -1,6 +1,6 @@
 import re
 import random
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 # 定义规则库:模式(正则表达式) -> 响应模板列表
 rules = {
